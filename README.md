@@ -35,10 +35,10 @@ curl -X POST http://localhost:3000/api/apply \
 ## Screenshots
 
 ### Frontend
-![Frontend](screenshot/frontend.png)
+![Frontend](screenshot/frontend.png.png)
 
 ### Health Check
-![Health](screenshot/health.png)
+![Health](screenshot/health.png.png)
 
 ### Tests Passed
-![Tests](screenshot/test-passed.png)
+![Tests](screenshot/test-passed.png.png)
