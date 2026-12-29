@@ -14,3 +14,20 @@ Full-stack Internship Portal with secure frontend + backend integration.
 cd backend
 npm install
 npm start
+
+## Example
+
+### 1. Health Check
+Request: `GET http://localhost:3000/health`
+Response: `{"status":"ok"}`
+
+### 2. Get Internships
+Request: `GET http://localhost:3000/api/internships`
+Response: `[{"id":1,"title":"Frontend Intern","company":"TechNova"}]`
+
+### 3. Apply
+Request:
+```bash
+curl -X POST http://localhost:3000/api/apply \
+  -H "Content-Type: application/json" \
+  -d '{"name":"sujata","email":"sujata@example.com","internshipId":1}'
