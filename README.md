@@ -31,3 +31,14 @@ Request:
 curl -X POST http://localhost:3000/api/apply \
   -H "Content-Type: application/json" \
   -d '{"name":"sujata","email":"sujata@example.com","internshipId":1}'
+
+## Screenshots
+
+### Frontend
+![Frontend](screenshot/frontend.png)
+
+### Health Check
+![Health](screenshot/health.png)
+
+### Tests Passed
+![Tests](screenshot/test-passed.png)
