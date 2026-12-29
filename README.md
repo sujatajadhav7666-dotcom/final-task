@@ -32,6 +32,7 @@ Request: POST http://localhost:3000/api/apply
 Body: {"name":"Sujata","email":"sujata@example.com","internshipId":1}
 Response: {"success":true,"message":"Application submitted successfully"}
 
+
 ## Screenshots
 
 ### Frontend
