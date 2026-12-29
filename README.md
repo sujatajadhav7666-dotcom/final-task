@@ -26,19 +26,12 @@ Request: `GET http://localhost:3000/api/internships`
 Response: `[{"id":1,"title":"Frontend Intern","company":"TechNova"}]`
 
 ### 3. Apply
-Request:
-```bash
-curl -X POST http://localhost:3000/api/apply \
-  -H "Content-Type: application/json" \
-  -d '{"name":"sujata","email":"sujata@example.com","internshipId":1}'
+
+Request: POST http://localhost:3000/api/apply
+Body: {"name":"Sujata","email":"sujata@example.com","internshipId":1}
+Response: {"success":true,"message":"Application submitted successfully"}
 
 ## Screenshots
-
-### Frontend
 ![Frontend](screenshot/frontend.png.png)
-
-### Health Check
 ![Health](screenshot/health.png.png)
-
-### Tests Passed
 ![Tests](screenshot/test-passed.png.png)
