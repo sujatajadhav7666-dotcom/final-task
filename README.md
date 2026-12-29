@@ -10,7 +10,6 @@ Full-stack Internship Portal with secure frontend + backend integration.
 - Logging & Health check
 
 ## How to run
-```bash
 cd backend
 npm install
 npm start
