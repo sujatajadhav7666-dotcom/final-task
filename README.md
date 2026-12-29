@@ -32,6 +32,12 @@ Body: {"name":"Sujata","email":"sujata@example.com","internshipId":1}
 Response: {"success":true,"message":"Application submitted successfully"}
 
 ## Screenshots
+
+### Frontend
 ![Frontend](screenshot/frontend.png.png)
+
+### Health Check
 ![Health](screenshot/health.png.png)
+
+### Tests Passed
 ![Tests](screenshot/test-passed.png.png)
