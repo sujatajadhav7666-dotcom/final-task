@@ -35,10 +35,10 @@ Response: {"success":true,"message":"Application submitted successfully"}
 ## Screenshots
 
 ### Frontend
-![Frontend](Screenshot/frontend.png.png)
+![Frontend](screenshot/frontend.png.png)
 
 ### Health Check
-![Health](Screenshot/health.png.png)
+![Health](screenshot/health.png.png)
 
 ### Tests Passed
-![Tests](Screenshot/test-passed.png.png)
+![Tests](screenshot/test-passed.png.png)
